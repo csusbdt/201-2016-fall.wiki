@@ -1,21 +1,10 @@
 ## CSE 201 Intro to Computer Science I
 
-Lecture Notes:
-
-* [[Conditions and Loops]]
-
-
-Assignments:
-
-table
-
+* [Syllabus](https://csusbdt.github.io/201-2016-fall/syl.pdf)
 
    Week  |    Lecture Notes    |       Assignment    
 :-------:|---------------------|----------------------
-[[Week 1]] | [[Data Types and Basic I/O]]
-
-
-[Syllabus](https://csusbdt.github.io/201-2016-fall/syl.pdf) | [[A1 Command Line]]
+1 | [[Data Types and Basic I/O]] | werwer
  2 | Data types | Data types assignment 
  3 | ... | ...
  4 | ... | ...
