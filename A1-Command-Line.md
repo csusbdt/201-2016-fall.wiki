@@ -13,33 +13,7 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  To
 
 * Create a free Cloud9 account.
 * Create a Cloud9 workspace named cse201 using the blank project type.
-* Share your cse201 workspace with the teaching assistant and the instructor. Their Cloud9 id's can be found in the course syllabus.
-
-## Read about Computer Science and Write your First Program
-
-Read [Gateway to Computer Science](https://github.com/csusbdt/201/blob/master/docs/csintro.pdf) and do the exercise described in the end of the document. Do the exercise on your local machine; don't use your Cloud9 workspace just yet.
-
-## Learn the Command Line Interface (20 points)
-
-At a minimum, you should learn the following UNIX commands for this course.  Questions on these will appear on the exams.  There are many other important UNIX commands but questions on them will not appear in any exam in this course.
-
-command |        description       |  example
---------|--------------------------|---------------------------
-pwd     | print working directory  | pwd
-cd      | change directory         | cd basics
-cp      | copy file or directory   | cp ex2.cpp ex3.cpp
-mv      | move file or directory   | mv hello.cpp bye.cpp
-rm      | remove file or directory | rm a.out
-mkdir   | make directory           | mkdir basics
-rmdir   | remove directory         | rmdir basics
-
-You also need to know how to use the following special symbols:
-
-symbol |       meaning     | example
--------|-------------------|---------------
-   .   | current directory | ./a.out
-  ..   | parent directory  | cd ..
-   ~   | home directory    | rm ~/a.out
+* Share your cse201 workspace with the teaching assistant. Their Cloud9 id can be found in the course syllabus.
 
 For this assignment, you should complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.
 
@@ -50,6 +24,8 @@ One helpful feature of the terminal window is called _command completion_. If yo
 __command history__
 
 Another helpful feature is called _command history_. This feature allows you to access a record of commands that you previously entered. Use the up and down arrow keys to scroll through the command history. Press enter at any previously entered command to run it again.
+
+OPTIONAL:
 
 ### Experience Working with C++ (10 points)
 
@@ -84,7 +60,7 @@ Modify the source code in _hello.cpp_ so that it displays _Hello, Alice._ Test t
 
 ## Submit Your Work
 
-To complete this lab, send an email to the teaching assistant that includes: your full name, a link to your Codecademy profile, and the URL of your Cloud9 cse201 workspace and CC the instructor in the email.  You can find these email addresses in the course syllabus. The subject line of your email should be __201 Assignment: Command Line__.
+To complete this lab, send an email to the teaching assistant that includes: your full name, a link to your Codecademy profile, and the URL of your Cloud9 cse201 workspace in the email.  You can find these email addresses in the course syllabus. The subject line of your email should be __201 Assignment: Command Line__.
 
 For full credit on this assignment, your Codecademy profile should list _Learn the Command Line_ as a completed skill and the hello program in your Cloud9 workspace should compile and run.
 
