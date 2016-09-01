@@ -2,7 +2,7 @@
 
    Week  |    Lecture Notes    |       Assignment    
 :-------:|---------------------|----------------------
- 1 | [Syllabus](https://csusbdt.github.io/201-2016-fall/syl.pdf) | [[A1 Command Line]]
+ [[Week 1]] | [Syllabus](https://csusbdt.github.io/201-2016-fall/syl.pdf) | [[A1 Command Line]]
  2 | Data types | Data types assignment 
  3 | ... | ...
  4 | ... | ...
